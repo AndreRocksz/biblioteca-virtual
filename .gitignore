@@ -1,0 +1,23 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Arquivos compilados do Java
+*.class
+out/
+
+# Arquivos de persistência da biblioteca
+dados/
+
+# Arquivos de log
+*.log
+
+# Arquivos temporários
+*.tmp
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+Desktop.ini
